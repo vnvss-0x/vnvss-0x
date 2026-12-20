@@ -1,8 +1,8 @@
 <!-- <center><img src="https://i.giphy.com/media/YQitE4YNQNahy/giphy.webp" alt="Profile Banner" width="800"></center> -->
 
-<h2 align="center">Hi 👋, I'm Anass Makhlouk</h2>
+<h2 align="center">Software & AI Engineering Student</h2>
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?duration=10000&center=true&vCenter=true&width=800&height=30&lines=Hello+this+is+vnvss_0x,+Welcome+to+my+Github+page.)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?duration=10000&center=true&vCenter=true&width=800&height=30&lines=Hello+this+is+Anass+Makhlouk,+Welcome+to+my+Github+page.)](https://git.io/typing-svg)
 
 ---
 <!-- ### 👦 About Me
